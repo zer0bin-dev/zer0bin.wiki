@@ -37,9 +37,9 @@ systemctl nginx restart # Or whichever process manager you use
 ```bash
 cd frontend
 cp config.example.json config.json
+```
 
 5. Configure frontend by editing `config.json`
-```
 | Key                                        | Values                   | Description                                                                   |
 | ------------------------------------------ | ------------------------ | ------------------------------------------------------------------------------ |
 | api_url                        | API URL     | The URL of the API   
