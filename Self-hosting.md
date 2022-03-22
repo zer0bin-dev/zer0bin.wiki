@@ -33,9 +33,17 @@ sudo nginx -t # Make sure everything's ok
 systemctl nginx restart # Or whichever process manager you use
 ```
 
-4. Build the frontend
+4. Configure backend by editing `config.json`
 ```bash
 cd frontend
+```
+| Key                                        | Values                   | Description                                                                   |
+| ------------------------------------------ | ------------------------ | ------------------------------------------------------------------------------ |
+| api_url                        | API URL     | The URL of the API   
+| confetti_chance                        | Number ≥ 1     | The chance of confetti showing on save   
+
+5. Build frontend
+```bash
 yarn
 yarn run build
 ```
@@ -47,7 +55,7 @@ psql -f schema.sql -U postgres zer0bin
 cp config.example.json config.json
 ```
 
-6. Edit `config.json`
+6. Configure backend by editing `config.json`
 
 | Key                                        | Values                   | Description                                                                    |
 | ------------------------------------------ | ------------------------ | ------------------------------------------------------------------------------ |
