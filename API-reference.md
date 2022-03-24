@@ -6,6 +6,12 @@
 </details>
 
 <details>
+<summary><strong>GET</strong> <code>/api/p/r/:id</code></summary>
+<strong>Get the raw content of a paste by ID</strong>
+<br>
+</details>
+
+<details>
 <summary><strong>POST</strong> <code>/api/p/n</code></summary>
 <strong>Post a new paste</strong>
 <br>
