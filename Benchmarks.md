@@ -1,31 +1,29 @@
 # Homepage
 
 ### Lighthouse
-![image](https://user-images.githubusercontent.com/44733677/159809182-41099a8b-3c41-476d-ab9a-2daaf27107e3.png)
-
+![image](https://user-images.githubusercontent.com/44733677/160207442-4cdf5f35-f64b-4c00-8e97-234db06fdb4b.png)
 
 ### Firefox network tab
-![image](https://user-images.githubusercontent.com/44733677/159808697-316a657b-b1e4-4260-a2f0-c1c6c2960fa6.png)
-![image](https://user-images.githubusercontent.com/44733677/159808712-87e96d8e-08e6-4295-88ba-6b22b8d11209.png)
+![image](https://user-images.githubusercontent.com/44733677/160207067-7869d658-2a85-4cc6-8b2e-b5a208d63c61.png)
+![image](https://user-images.githubusercontent.com/44733677/160207091-d880a344-8067-4967-927a-a87a35786aab.png)
 
 
-# 20 line paste
+# 50 line paste
 
 ### Lighthouse
-![image](https://user-images.githubusercontent.com/44733677/159809147-d8fdd2d5-4e1c-4381-ab49-8f249d7cbf61.png)
-
+![image](https://user-images.githubusercontent.com/44733677/160207360-417b1e5b-f6ca-46a1-919f-10fcaabb2797.png)
 
 ### Firefox network tab
-![image](https://user-images.githubusercontent.com/44733677/159808773-d368759e-c940-4ac6-bf49-c0ec957e9800.png)
-![image](https://user-images.githubusercontent.com/44733677/159808789-83ca21a3-f42d-4734-a8c1-9f236627a7ec.png)
+![image](https://user-images.githubusercontent.com/44733677/160207121-520b2529-3482-42ca-a882-d6cef29576b4.png)
+![image](https://user-images.githubusercontent.com/44733677/160207140-48d41176-8f34-4e67-be1f-f041c9adb945.png)
 
 
 # Markdown paste with images
 
 ### Lighthouse
-![image](https://user-images.githubusercontent.com/44733677/159809081-b3f3057e-03e8-4966-ae8f-ae405acff857.png)
-
+![image](https://user-images.githubusercontent.com/44733677/160207497-3c8fff10-c54b-4fa7-b3bf-fd2cf8a76ded.png)
 
 ### Firefox network tab
-![image](https://user-images.githubusercontent.com/44733677/159808960-36df8248-88d0-4a5d-861f-d6ff8a1afcfa.png)
-![image](https://user-images.githubusercontent.com/44733677/159808982-4cb4eea2-c068-4330-acaa-9a849819b21d.png)
+![image](https://user-images.githubusercontent.com/44733677/160207199-0a943aaf-e358-4c27-9238-96158f58d6e1.png)
+![image](https://user-images.githubusercontent.com/44733677/160207212-e47e8400-74da-4784-a3f7-985fce986836.png)
+
