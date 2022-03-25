@@ -1,3 +1,5 @@
+# This is with `gzip` compression
+
 # Homepage
 
 ### Lighthouse
