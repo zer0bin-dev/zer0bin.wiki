@@ -1,4 +1,4 @@
-# This is with `gzip` compression
+### ❗ All are with `gzip` compression
 
 # Homepage
 
