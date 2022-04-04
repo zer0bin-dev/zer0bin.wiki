@@ -3,7 +3,7 @@
 # Homepage
 
 ### Lighthouse
-![image](https://user-images.githubusercontent.com/44733677/160207442-4cdf5f35-f64b-4c00-8e97-234db06fdb4b.png)
+![image](https://user-images.githubusercontent.com/44733677/161489024-75ed20b7-797a-441e-b9b3-ba8a68ea131e.png)
 
 ### Firefox network tab
 ![image](https://user-images.githubusercontent.com/44733677/160209912-b83c1a8a-2c60-4da6-a9da-22f236fec2d4.png)
