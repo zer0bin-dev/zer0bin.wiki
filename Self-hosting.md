@@ -46,6 +46,8 @@ cp config.example.json config.json
 | api_url                        | API URL     | The URL of the API   
 | confetti_chance                        | Number ≥ 1     | The chance of confetti showing on save   
 
+###### Run `mv style/font-fira.scss style/font.scss` if you would like to replace Cartograph CF with Fira Code
+
 6. Build frontend
 ```bash
 yarn
